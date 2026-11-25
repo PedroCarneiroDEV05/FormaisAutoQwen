@@ -1,0 +1,107 @@
+{
+  "fundamentos": {
+    "exemplo_id": "fund_001",
+    "num_estados": 0,
+    "alfabeto": [],
+    "messages": [
+      {
+        "role": "user",
+        "content": "O que é um Autômato Finito Determinístico (AFD) e como ele decide a aceitação de uma palavra?"
+      },
+      {
+        "role": "assistant",
+        "content": "Um Autômato Finito Determinístico (AFD) é um modelo matemático de computação que reconhece linguagens regulares. Ele lê uma palavra símbolo por símbolo, da esquerda para a direita, partindo de um estado inicial único e mudando de estado de forma totalmente determinada.\n\nFormalmente, é definido pela quíntupla M = (Q, Σ, δ, q0, F). Após consumir todos os símbolos da entrada, a palavra é aceita se, e somente se, o estado alcançado pertencer ao conjunto F de estados finais; caso contrário, é rejeitada."
+      }
+    ]
+  },
+  "interpretacao": {
+    "exemplo_id": "interp_termina_1_01_1",
+    "num_estados": 2,
+    "alfabeto": [
+      "0",
+      "1"
+    ],
+    "messages": [
+      {
+        "role": "user",
+        "content": "Considere o AFD M = (Q, Σ, δ, q0, F) com Q = {q0, q1}, Σ = {0, 1}, estado inicial q0, F = {q1} e tabela de transições:\n\n| Estado | 0 | 1 |\n|---|---|---|\n| →q0 | q0 | q1 |\n| *q1 | q0 | q1 |\n\nInterprete o papel dos estados, informe se a palavra vazia ε é aceita e descreva a linguagem reconhecida."
+      },
+      {
+        "role": "assistant",
+        "content": "Analisando a quíntupla de 2 estados:\n\n**Significado dos estados:**\n- q0: nenhum símbolo foi lido ainda ou o último símbolo lido não foi '1'\n- q1: o último símbolo lido foi '1'\n\n**Palavra vazia ε:** Como o estado inicial é q0 e F = {q1}, a palavra vazia ε é rejeitada (pois q0 ∉ F).\n\n**Linguagem reconhecida:** O autômato reconhece palavras sobre {0, 1} que terminam com o símbolo '1'.\n- Exemplos aceitos: 1, 01\n- Exemplos rejeitados: ε, 10"
+      }
+    ]
+  },
+  "construcao": {
+    "exemplo_id": "constr_termina_1_01_1",
+    "num_estados": 2,
+    "alfabeto": [
+      "0",
+      "1"
+    ],
+    "messages": [
+      {
+        "role": "user",
+        "content": "Construa um AFD completo sobre o alfabeto {0, 1} que reconheça palavras sobre {0, 1} que terminam com o símbolo '1'. Apresente a quíntupla formal M = (Q, Σ, δ, q0, F), o significado dos estados, todas as transições e teste uma palavra aceita e uma rejeitada."
+      },
+      {
+        "role": "assistant",
+        "content": "Para reconhecer palavras sobre {0, 1} que terminam com o símbolo '1', utilizamos um AFD completo com 2 estados:\n\n**Significado dos estados:**\n- q0: nenhum símbolo foi lido ainda ou o último símbolo lido não foi '1'\n- q1: o último símbolo lido foi '1'\n\n**Definição formal:**\n- Q = {q0, q1}\n- Σ = {0, 1}\n- q0 = q0\n- F = {q1}\n\n**Função de transição δ:**\n- δ(q0, 0) = q0\n- δ(q0, 1) = q1\n- δ(q1, 0) = q0\n- δ(q1, 1) = q1\n\n**Verificação prática:**\n1) Simulação da palavra '1':\n- Estado inicial: q0\n- Conjunto de estados finais (F): {q1}\n- Transições executadas:\n  1. Lendo '1': δ(q0, 1) = q1\n- Estado alcançado ao final: q1 (pertence a F).\nConclusão: a palavra '1' foi ACEITA.\n\n2) Simulação da palavra ε (palavra vazia):\n- Estado inicial: q0\n- Conjunto de estados finais (F): {q1}\n- Nenhum símbolo consumido (palavra vazia permanece no estado inicial).\n- Estado alcançado ao final: q0 (não pertence a F).\nConclusão: a palavra ε (palavra vazia) foi REJEITADA."
+      }
+    ]
+  },
+  "simulacao": {
+    "exemplo_id": "sim_termina_1_01_1",
+    "num_estados": 2,
+    "alfabeto": [
+      "0",
+      "1"
+    ],
+    "messages": [
+      {
+        "role": "user",
+        "content": "Considere o AFD abaixo:\nAFD TerminaEm_1_01: M = (Q, Σ, δ, q0, F)\n- Q = {q0, q1}\n- Σ = {0, 1}\n- q0 = q0\n- F = {q1}\n- δ (transições):\n  δ(q0, 0) = q0\n  δ(q0, 1) = q1\n  δ(q1, 0) = q0\n  δ(q1, 1) = q1\n\nSimule a leitura da palavra ε (palavra vazia), mostrando cada transição executada, o estado final alcançado e se a palavra é aceita ou rejeitada."
+      },
+      {
+        "role": "assistant",
+        "content": "Simulação da palavra ε (palavra vazia):\n- Estado inicial: q0\n- Conjunto de estados finais (F): {q1}\n- Nenhum símbolo consumido (palavra vazia permanece no estado inicial).\n- Estado alcançado ao final: q0 (não pertence a F).\nConclusão: a palavra ε (palavra vazia) foi REJEITADA."
+      }
+    ]
+  },
+  "analise_erros": {
+    "exemplo_id": "erro_termina_1_01_nd",
+    "num_estados": 2,
+    "alfabeto": [
+      "0",
+      "1"
+    ],
+    "messages": [
+      {
+        "role": "user",
+        "content": "Analise a especificação abaixo e diga se ela define um AFD válido. Identifique precisamente qualquer erro estrutural:\n\n- Q = {q0, q1}\n- Σ = {0, 1}\n- q0 = q0\n- F = {q1}\n- Transições informadas:\n  δ(q0, 1) = q1\n  δ(q1, 1) = q1\n  δ(q0, 0) = q0\n  δ(q1, 0) = q0\n  δ(q0, 0) = q1"
+      },
+      {
+        "role": "assistant",
+        "content": "Diagnóstico: ESPECIFICAÇÃO INVÁLIDA PARA AFD\n- Determinístico: Não\n- Completo: Sim\n- Estados finais reconhecidos: q1\n\nErros estruturais encontrados:\n  1. [NAO_DETERMINISMO] Violação de determinismo: o par (q0, '0') possui múltiplas transições para {q0, q1}.\n\nCorreção sugerida: manter apenas uma transição para o par (q0, '0'), removendo a ambiguidade não determinística."
+      }
+    ]
+  },
+  "validacao": {
+    "exemplo_id": "val_termina_1_01_correto",
+    "num_estados": 2,
+    "alfabeto": [
+      "0",
+      "1"
+    ],
+    "messages": [
+      {
+        "role": "user",
+        "content": "Um estudante propôs o AFD abaixo para reconhecer palavras sobre {0, 1} que terminam com o símbolo '1':\n\nAFD TerminaEm_1_01: M = (Q, Σ, δ, q0, F)\n- Q = {q0, q1}\n- Σ = {0, 1}\n- q0 = q0\n- F = {q1}\n- δ (transições):\n  δ(q0, 0) = q0\n  δ(q0, 1) = q1\n  δ(q1, 0) = q0\n  δ(q1, 1) = q1\n\nValide se o autômato é estruturalmente um AFD completo e se atende corretamente à linguagem pedida."
+      },
+      {
+        "role": "assistant",
+        "content": "Diagnóstico: AFD VÁLIDO E COMPLETO\n- Determinístico: Sim\n- Completo: Sim\n- Estados finais reconhecidos: q1\n\nNenhum erro ou aviso estrutural encontrado.\n\nValidação semântica: o autômato reconhece corretamente palavras sobre {0, 1} que terminam com o símbolo '1'.\n- Palavras aceitas verificadas: 1, 01\n- Palavras rejeitadas verificadas: ε, 10"
+      }
+    ]
+  }
+}

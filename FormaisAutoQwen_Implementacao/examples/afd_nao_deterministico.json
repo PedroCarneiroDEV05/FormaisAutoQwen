@@ -1,0 +1,13 @@
+{
+  "nome": "Exemplo_Nao_Deterministico_Incompleto",
+  "estados": ["A", "B"],
+  "alfabeto": ["0", "1"],
+  "estado_inicial": "A",
+  "estados_finais": ["B"],
+  "transicoes": [
+    {"origem": "A", "simbolo": "0", "destino": "A"},
+    {"origem": "A", "simbolo": "1", "destino": "B"},
+    {"origem": "B", "simbolo": "1", "destino": "A"},
+    {"origem": "B", "simbolo": "1", "destino": "B"}
+  ]
+}

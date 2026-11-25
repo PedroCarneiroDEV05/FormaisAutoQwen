@@ -1,0 +1,11 @@
+# Dependências para o notebook de fine-tuning no Google Colab (GPU T4)
+# Mantém o requirements.txt local intacto para execução offline do motor simbólico.
+
+torch>=2.5.0
+transformers>=4.51.0,<6.0.0
+peft>=0.15.0
+trl>=0.16.0
+datasets>=3.0.0
+accelerate>=1.0.0
+safetensors>=0.4.0
+huggingface_hub>=0.29.0

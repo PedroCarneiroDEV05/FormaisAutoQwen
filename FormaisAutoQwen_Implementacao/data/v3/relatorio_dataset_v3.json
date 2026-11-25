@@ -1,0 +1,90 @@
+{
+  "total_bruto": 766,
+  "total_valido_unico": 766,
+  "duplicatas_removidas": 0,
+  "erros_validacao": [],
+  "vazamentos_entre_splits": [],
+  "sobreposicoes_com_legado": [],
+  "distribuicao_splits": {
+    "train": 581,
+    "val": 92,
+    "test": 93
+  },
+  "distribuicao_categorias": {
+    "analise_erros": 174,
+    "construcao": 116,
+    "fundamentos": 12,
+    "interpretacao": 116,
+    "simulacao": 232,
+    "validacao": 116
+  },
+  "distribuicao_categorias_por_split": {
+    "train": {
+      "analise_erros": 132,
+      "construcao": 88,
+      "fundamentos": 9,
+      "interpretacao": 88,
+      "simulacao": 176,
+      "validacao": 88
+    },
+    "val": {
+      "analise_erros": 21,
+      "construcao": 14,
+      "fundamentos": 1,
+      "interpretacao": 14,
+      "simulacao": 28,
+      "validacao": 14
+    },
+    "test": {
+      "analise_erros": 21,
+      "construcao": 14,
+      "fundamentos": 2,
+      "interpretacao": 14,
+      "simulacao": 28,
+      "validacao": 14
+    }
+  },
+  "distribuicao_estados": {
+    "0": 8,
+    "2": 238,
+    "3": 260,
+    "4": 143,
+    "5": 117
+  },
+  "distribuicao_alfabetos": {
+    "(conceitual)": 8,
+    "{0,1,2}": 79,
+    "{0,1}": 209,
+    "{a,b,c}": 78,
+    "{a,b}": 196,
+    "{x,y}": 196
+  },
+  "auditoria_legado_v3": {
+    "disponivel": true,
+    "arquivo": "C:\\Users\\Pedro\\OneDrive\\Área de Trabalho\\FormaisAutoQwen\\FormaisAutoQwen_backup_copia_20261125_015719-20261125T020328Z-1-001\\FormaisAutoQwen_backup_copia_20261125_015719\\data\\afd_v3.jsonl",
+    "total_exemplos": 30,
+    "erros_schema_ou_chave": [
+      "Usa chave 'mensagens' (português) em vez de 'messages' (padrão SFTTrainer)."
+    ],
+    "colisoes_detectadas_com_eval": [
+      {
+        "linha_afd_v3": 21,
+        "arquivo_eval": "avaliacao_afd_v3.jsonl",
+        "similaridade_jaccard": 0.52,
+        "pergunta_treino": "Qual é a diferença entre a função de transição δ e o conjunto de estados finais F?"
+      },
+      {
+        "linha_afd_v3": 23,
+        "arquivo_eval": "avaliacao_afd_v3.jsonl",
+        "similaridade_jaccard": 0.452,
+        "pergunta_treino": "Em um AFD para palavras binárias terminadas em 1, a palavra 1101 é aceita? Mostre cada transição."
+      },
+      {
+        "linha_afd_v3": 25,
+        "arquivo_eval": "avaliacao_afd_v3.jsonl",
+        "similaridade_jaccard": 0.63,
+        "pergunta_treino": "Um AFD tem Q={q0,q1}, alfabeto {a,b}, estado inicial q0, F={q1}, δ(q0,a)=q1 e δ(q1,b)=q0. A palavra ab é aceita?"
+      }
+    ]
+  }
+}

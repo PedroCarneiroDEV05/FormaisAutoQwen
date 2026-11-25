@@ -1,0 +1,9 @@
+{
+  "base_model_id": "Qwen/Qwen3-0.6B",
+  "adapter_path": null,
+  "max_new_tokens": 768,
+  "temperature": 0.0,
+  "do_sample": false,
+  "enable_thinking": false,
+  "local_files_only": false
+}

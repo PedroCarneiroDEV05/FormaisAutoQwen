@@ -1,0 +1,54 @@
+{
+  "project": "FormaisAutoQwen",
+  "version": "V3",
+  "base_model_id": "Qwen/Qwen3-0.6B",
+  "dataset": {
+    "train_file": "data/v3_corrigida/train.jsonl",
+    "val_file": "data/v3_corrigida/val.jsonl",
+    "test_file_isolated": "data/v3_corrigida/test.jsonl",
+    "note": "test.jsonl permanece estritamente isolado e não é carregado nem referenciado durante o treino."
+  },
+  "tokenizer": {
+    "enable_thinking": false,
+    "max_length": 1024,
+    "padding_side": "right"
+  },
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "bias": "none",
+    "task_type": "CAUSAL_LM",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "training": {
+    "num_train_epochs": 5,
+    "per_device_train_batch_size": 1,
+    "per_device_eval_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "learning_rate": 5e-5,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "fp16": true,
+    "bf16": false,
+    "gradient_checkpointing": true,
+    "eval_strategy": "epoch",
+    "save_strategy": "epoch",
+    "save_total_limit": 3,
+    "load_best_model_at_end": true,
+    "metric_for_best_model": "eval_loss",
+    "greater_is_better": false,
+    "logging_steps": 5,
+    "seed": 42
+  }
+}

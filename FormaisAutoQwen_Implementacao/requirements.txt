@@ -1,0 +1,12 @@
+# O motor simbólico de AFD, as interfaces (CLI e Web local) e os testes automatizados
+# utilizam apenas a biblioteca padrão do Python (>= 3.10).
+#
+# Dependências opcionais para ativar inferência com Qwen/Qwen3-0.6B + LoRA:
+torch>=2.6.0
+transformers>=4.51.0,<6.0.0
+peft>=0.15.0
+accelerate>=1.0.0
+safetensors>=0.4.0
+
+# Opcional para execução de testes com pytest (alternativa ao unittest nativo):
+pytest>=8.0.0

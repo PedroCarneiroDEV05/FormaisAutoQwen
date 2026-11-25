@@ -1,0 +1,35 @@
+# Python / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Ambientes virtuais e credenciais
+.venv/
+venv/
+env/
+.env
+*.pem
+*.key
+
+# Modelos, adaptadores e checkpoints locais (não enviar pesos ao GitHub)
+adapters/
+checkpoints/
+resultados/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# Backups e arquivos compactados
+*.zip
+*.tar.gz
+FormaisAutoQwen_backup_*
+
+# Sistema operacional / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

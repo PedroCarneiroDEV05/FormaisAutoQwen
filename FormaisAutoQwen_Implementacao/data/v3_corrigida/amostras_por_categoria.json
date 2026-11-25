@@ -1,0 +1,149 @@
+{
+  "fundamentos": {
+    "categoria": "fundamentos",
+    "familia_canonica": "fund_000",
+    "metadados": {
+      "indice": 0
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Você é um tutor especializado em Linguagens Formais e Autômatos. Explica conceitos de Autômatos Finitos Determinísticos (AFD) de forma didática, passo a passo, em português, adequado para estudantes universitários."
+      },
+      {
+        "role": "user",
+        "content": "O que é um Autômato Finito Determinístico (AFD)?"
+      },
+      {
+        "role": "assistant",
+        "content": "Um AFD é uma estrutura matemática M = (Q, Σ, δ, q₀, F) com cinco componentes:\n• Q: conjunto finito não vazio de estados\n• Σ: alfabeto finito de símbolos de entrada\n• δ: Q × Σ → Q, função de transição total e determinística\n• q₀ ∈ Q: estado inicial único\n• F ⊆ Q: conjunto de estados de aceitação\n\nO AFD processa palavras símbolo a símbolo, seguindo exatamente uma transição por estado e símbolo. Aceita uma palavra se, ao consumi-la completamente a partir de q₀, chega a um estado em F."
+      }
+    ]
+  },
+  "interpretacao": {
+    "categoria": "interpretacao",
+    "familia_canonica": "termina_s0",
+    "metadados": {
+      "familia": "termina_s0",
+      "alfabeto": [
+        "0",
+        "1"
+      ],
+      "estados": [
+        "q0",
+        "q1"
+      ]
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Você é um tutor especializado em Linguagens Formais e Autômatos. Explica conceitos de Autômatos Finitos Determinísticos (AFD) de forma didática, passo a passo, em português, adequado para estudantes universitários."
+      },
+      {
+        "role": "user",
+        "content": "Analise o seguinte autômato e determine qual linguagem ele reconhece:\n\nAutômato M = (Q, Σ, δ, q₀, F) onde:\n  Q = {q0, q1}\n  Σ = {0, 1}\n  q₀ = q0\n  F = {q1}\n  δ:\n    δ(q0, 0) = q1\n    δ(q0, 1) = q0\n    δ(q1, 0) = q1\n    δ(q1, 1) = q0\n\nDescreva informalmente a linguagem L(M), dê exemplos de palavras aceitas e rejeitadas, e explique o papel de cada estado."
+      },
+      {
+        "role": "assistant",
+        "content": "**Linguagem reconhecida:** L(M) é o conjunto de palavras que terminam com '0' sobre o alfabeto Σ = {0, 1}.\n\n**Tabela de transição:**\n```\nδ    |   0   |   1  \n--------------------\nq0   |  q1   |  q0  \nq1   |  q1   |  q0  \n```\n\n**Papel de cada estado:**\n• **q0**: estado inicial — último símbolo visto foi '1' (ou nenhum)\n• **q1**: último símbolo visto foi '0' — estado de aceitação\n\n**Exemplos de palavras aceitas:**\n'0', '10', '00'\n\n**Exemplos de palavras rejeitadas:**\n'ε', '1', '01'"
+      }
+    ]
+  },
+  "construcao": {
+    "categoria": "construcao",
+    "familia_canonica": "termina_s0",
+    "metadados": {
+      "familia": "termina_s0",
+      "alfabeto": [
+        "0",
+        "1"
+      ],
+      "estados": [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ]
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Você é um tutor especializado em Linguagens Formais e Autômatos. Explica conceitos de Autômatos Finitos Determinísticos (AFD) de forma didática, passo a passo, em português, adequado para estudantes universitários."
+      },
+      {
+        "role": "user",
+        "content": "Construa um AFD que reconheça a linguagem de palavras sobre Σ = {0,1} que terminam com '0'."
+      },
+      {
+        "role": "assistant",
+        "content": "**Estratégia de construção:** usar dois estados para rastrear o último símbolo: q0 (último foi '1' ou nenhum) e q1 (último foi '0').\n\n**Autômato construído:**\nAutômato M = (Q, Σ, δ, q₀, F) onde:\n  Q = {q0, q1}\n  Σ = {0, 1}\n  q₀ = q0\n  F = {q1}\n  δ:\n    δ(q0, 0) = q1\n    δ(q0, 1) = q0\n    δ(q1, 0) = q1\n    δ(q1, 1) = q0\n\n**Tabela de transição:**\n```\nδ    |   0   |   1  \n--------------------\nq0   |  q1   |  q0  \nq1   |  q1   |  q0  \n```\n\n**Verificação:**\n• Estados: Q = {q0, q1}\n• Estado inicial: q0\n• Estados finais: F = {q1}\n• Total de transições: 4 (2 estados × 2 símbolos = 4 esperadas — AFD completo)\n\nO autômato é **completo** e **determinístico**: para cada par (estado, símbolo) há exatamente um destino definido."
+      }
+    ]
+  },
+  "simulacao": {
+    "categoria": "simulacao",
+    "familia_canonica": "termina_s0",
+    "metadados": {
+      "familia": "termina_s0",
+      "palavra": "0",
+      "aceita": true
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Você é um tutor especializado em Linguagens Formais e Autômatos. Explica conceitos de Autômatos Finitos Determinísticos (AFD) de forma didática, passo a passo, em português, adequado para estudantes universitários."
+      },
+      {
+        "role": "user",
+        "content": "Simule passo a passo a palavra '0' no autômato M abaixo e diga se ela é aceita ou rejeitada.\n\nAutômato M = (Q, Σ, δ, q₀, F) onde:\n  Q = {q0, q1}\n  Σ = {0, 1}\n  q₀ = q0\n  F = {q1}\n  δ:\n    δ(q0, 0) = q1\n    δ(q0, 1) = q0\n    δ(q1, 0) = q1\n    δ(q1, 1) = q0"
+      },
+      {
+        "role": "assistant",
+        "content": "**Simulação de '0' em M:**\n\nEstado inicial: q0\n  Passo 1: δ(q0, 0) = q1\n\nEstado ao final: **q1**\nF = {q1}\n\nA palavra '0' **é ACEITA** por M, pois δ*(q0, '0') = q1 ∈ F = {q1}."
+      }
+    ]
+  },
+  "validacao": {
+    "categoria": "validacao",
+    "familia_canonica": "termina_s0",
+    "metadados": {
+      "familia": "termina_s0",
+      "positivo": true
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Você é um tutor especializado em Linguagens Formais e Autômatos. Explica conceitos de Autômatos Finitos Determinísticos (AFD) de forma didática, passo a passo, em português, adequado para estudantes universitários."
+      },
+      {
+        "role": "user",
+        "content": "Um estudante afirmou que o autômato M abaixo reconhece a linguagem de palavras que terminam com '0' sobre Σ = {0, 1}. Verifique se M está corretamente especificado e se a afirmação do estudante é verdadeira.\n\nAutômato M = (Q, Σ, δ, q₀, F) onde:\n  Q = {q0, q1}\n  Σ = {0, 1}\n  q₀ = q0\n  F = {q1}\n  δ:\n    δ(q0, 0) = q1\n    δ(q0, 1) = q0\n    δ(q1, 0) = q1\n    δ(q1, 1) = q0"
+      },
+      {
+        "role": "assistant",
+        "content": "**Verificação estrutural:**\n• Q = {q0, q1} — conjunto não vazio ✓\n• Σ = {0, 1} ✓\n• q₀ = q0 ∈ Q ✓\n• F = {q1} ⊆ Q ✓\n• δ tem 4 transições para 2×2=4 pares — AFD completo ✓\n• Nenhum par (estado, símbolo) com dois destinos — determinístico ✓\n\n**Verificação da linguagem reconhecida:**\nO autômato M reconhece a linguagem de palavras que terminam com '0'. A afirmação do estudante está **correta**.\n\n**Conclusão:** M é um AFD válido e bem especificado. ✓"
+      }
+    ]
+  },
+  "analise_erros": {
+    "categoria": "analise_erros",
+    "familia_canonica": "erro_nao_determinismo",
+    "metadados": {
+      "tipo_erro": "NAO_DETERMINISMO"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Você é um tutor especializado em Linguagens Formais e Autômatos. Explica conceitos de Autômatos Finitos Determinísticos (AFD) de forma didática, passo a passo, em português, adequado para estudantes universitários."
+      },
+      {
+        "role": "user",
+        "content": "Um estudante propôs o seguinte autômato M para reconhecer palavras sobre {0,1} que terminam em '1'. Verifique se M é um AFD válido.\n\nM = (Q, Σ, δ, q₀, F) onde:\n  Q = {q0, q1}\n  Σ = {0, 1}\n  q₀ = q0\n  F = {q1}\n  δ:\n    δ(q0, 0) = q0\n    δ(q0, 1) = q0\n    δ(q0, 1) = q1\n    δ(q1, 0) = q0\n    δ(q1, 1) = q1"
+      },
+      {
+        "role": "assistant",
+        "content": "**1. Problema identificado:**\nO autômato M não é determinístico. Existem duas transições a partir do estado q0 lendo o símbolo '1': δ(q0, 1) = q0 e δ(q0, 1) = q1 simultaneamente.\n\n**2. Por que isso invalida o AFD:**\nPor definição, a função de transição de um AFD deve ser total e *determinística*: para cada par (estado, símbolo) ∈ Q × Σ, deve existir exatamente um estado destino. Ter duas saídas para o mesmo par viola o caráter determinístico — o autômato não sabe qual caminho seguir.\n\n**3. Parte da definição formal afetada:**\nδ: Q × Σ → Q (deve ser uma função, não uma relação). A função não está bem definida para o par (q0, '1').\n\n**4. Como corrigir:**\nElimine a transição redundante. Para reconhecer palavras que terminam em '1', basta: δ(q0, 1) = q1 (vai para o estado de aceitação). A transição δ(q0, 1) = q0 deve ser removida.\n\n**5. Definição corrigida:**\nM = ({q0, q1}, {0,1}, δ, q0, {q1}) onde:\n  δ(q0, 0) = q0\n  δ(q0, 1) = q1\n  δ(q1, 0) = q0\n  δ(q1, 1) = q1\n\nAgora δ é uma função total e determinística: cada par (estado, símbolo) tem exatamente um destino."
+      }
+    ]
+  }
+}
