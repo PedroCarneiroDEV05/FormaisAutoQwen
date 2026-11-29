@@ -33,3 +33,8 @@ FormaisAutoQwen_backup_*
 Thumbs.db
 .vscode/
 .idea/
+
+# Permitir publicação dos resultados finais da V3
+!resultados/
+!resultados/v3/
+!resultados/v3/**!resultados/v3/adaptador_final/adapter_model.safetensors
