@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/formaisautoqwen/afd-v4-1.schema.json",
+  "title": "Envelope canonico de AFD V4",
+  "description": "Valida a forma do documento. Propriedades matematicas do automato sao verificadas pelo verificador formal independente.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "spec_id",
+    "kind",
+    "convention",
+    "Q",
+    "Sigma",
+    "Q0",
+    "F",
+    "delta",
+    "epsilon_transitions"
+  ],
+  "properties": {
+    "schema_version": {"const": "afd-v4-1"},
+    "spec_id": {"type": "string", "minLength": 1},
+    "kind": {"enum": ["afd_valid", "afd_partial", "invalid_structure"]},
+    "convention": {"enum": ["total", "partial_implicit_sink"]},
+    "claimed_language": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["family_id"],
+          "properties": {
+            "family_id": {"type": "string"},
+            "params": {"type": "object"}
+          },
+          "additionalProperties": false
+        },
+        {"type": "null"}
+      ]
+    },
+    "Q": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "Sigma": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "Q0": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1}
+    },
+    "F": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "delta": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/transition"}
+    },
+    "epsilon_transitions": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/epsilonTransition"}
+    },
+    "claimed_transition_count": {"type": "integer", "minimum": 0},
+    "explanation_requirements": {
+      "type": "array",
+      "items": {"enum": ["list_all_states", "enumerate_transitions"]}
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "transition": {
+      "type": "object",
+      "required": ["from", "symbol", "to"],
+      "properties": {
+        "from": {"type": "string", "minLength": 1},
+        "symbol": {"type": "string", "minLength": 1},
+        "to": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false
+    },
+    "epsilonTransition": {
+      "type": "object",
+      "required": ["from", "to"],
+      "properties": {
+        "from": {"type": "string", "minLength": 1},
+        "to": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"kind": {"const": "afd_valid"}}},
+      "then": {
+        "properties": {
+          "convention": {"const": "total"},
+          "Sigma": {"minItems": 1},
+          "Q0": {"minItems": 1, "maxItems": 1},
+          "epsilon_transitions": {"maxItems": 0}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"kind": {"const": "afd_partial"}}},
+      "then": {
+        "properties": {
+          "convention": {"const": "partial_implicit_sink"},
+          "Sigma": {"minItems": 1},
+          "Q0": {"minItems": 1, "maxItems": 1},
+          "epsilon_transitions": {"maxItems": 0}
+        }
+      }
+    }
+  ]
+}

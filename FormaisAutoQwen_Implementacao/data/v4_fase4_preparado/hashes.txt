@@ -1,0 +1,7 @@
+{
+  "relatorio_contagens.json": "d7a36ee41ad3fe9e0b4e0ccb5e684b502182fbb6e956fcc83189b80539be79d5",
+  "relatorio_preflight.json": "9a09cc92d07f5f21a84443fc3c98e495a212f5abaa9ac2a76a632c3d83f5fccf",
+  "source_messages": "24a6e70c1785c27705071fc8c6c35121721b73a4be66f5091e9e57c7089de7db",
+  "train.jsonl": "c56f436b252eb7744cf457c39e136d8314a9997c36d6cbc3318e90bc5164da57",
+  "validation.jsonl": "8770d637f95cc5357eeed16567a69222feb5157845eb4ed6e97449bb8381eeb8"
+}

@@ -1,0 +1,44 @@
+{
+  "autossuficiencia": {
+    "coerente": true,
+    "erros": []
+  },
+  "coerente": true,
+  "contagens": {
+    "por_categoria": {
+      "EQ": 8,
+      "composta": 48,
+      "conceitual_sem_afd": 144,
+      "fundamento": 92,
+      "portador_erro": 168,
+      "regular_com_afd": 576
+    },
+    "por_categoria_split": {
+      "EQ@test_structural": 8,
+      "composta@test_structural": 48,
+      "conceitual_sem_afd@test_conceptual": 144,
+      "fundamento@test_conceptual": 12,
+      "fundamento@test_structural": 16,
+      "fundamento@train": 48,
+      "fundamento@validation": 16,
+      "portador_erro@test_conceptual": 24,
+      "portador_erro@test_structural": 24,
+      "portador_erro@train": 96,
+      "portador_erro@validation": 24,
+      "regular_com_afd@test_structural": 192,
+      "regular_com_afd@train": 240,
+      "regular_com_afd@validation": 144
+    },
+    "por_split": {
+      "test_conceptual": 180,
+      "test_structural": 288,
+      "train": 384,
+      "validation": 184
+    },
+    "total": 1036
+  },
+  "erros": [],
+  "k": 0,
+  "total_geral": 1036,
+  "total_principal": 988
+}

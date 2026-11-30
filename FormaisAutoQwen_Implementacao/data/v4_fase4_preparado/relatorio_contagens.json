@@ -1,0 +1,50 @@
+{
+  "train": {
+    "estatisticas": {
+      "caracteres_prompt": {
+        "max": 1784,
+        "media": 1078.1,
+        "min": 345
+      },
+      "caracteres_resposta": {
+        "max": 656,
+        "media": 155.2,
+        "min": 35
+      },
+      "por_categoria": {
+        "fundamento": 48,
+        "portador_erro": 96,
+        "regular_com_afd": 240
+      },
+      "por_split": {
+        "train": 384
+      },
+      "total": 384
+    },
+    "exemplos": 384
+  },
+  "validation": {
+    "estatisticas": {
+      "caracteres_prompt": {
+        "max": 1727,
+        "media": 1132.7,
+        "min": 369
+      },
+      "caracteres_resposta": {
+        "max": 1014,
+        "media": 148.6,
+        "min": 35
+      },
+      "por_categoria": {
+        "fundamento": 16,
+        "portador_erro": 24,
+        "regular_com_afd": 144
+      },
+      "por_split": {
+        "validation": 184
+      },
+      "total": 184
+    },
+    "exemplos": 184
+  }
+}

@@ -1,0 +1,1825 @@
+{
+  "conceitual": [
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F03(Σ={a,b}, n=3, operator='ge')",
+      "family_id": "F03",
+      "instance_id": "F03_13989dbd7f50e5c4",
+      "papel": "conceitual",
+      "values": {
+        "n": 3,
+        "operator": "ge"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F03(Σ={a,b}, n=2, operator='le')",
+      "family_id": "F03",
+      "instance_id": "F03_260ca50ceaa07a3f",
+      "papel": "conceitual",
+      "values": {
+        "n": 2,
+        "operator": "le"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F03(Σ={a,b}, n=3, operator='le')",
+      "family_id": "F03",
+      "instance_id": "F03_657519c3dbc333bc",
+      "papel": "conceitual",
+      "values": {
+        "n": 3,
+        "operator": "le"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F03(Σ={a,b}, n=2, operator='eq')",
+      "family_id": "F03",
+      "instance_id": "F03_7c99aa72cbfdc238",
+      "papel": "conceitual",
+      "values": {
+        "n": 2,
+        "operator": "eq"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F03(Σ={a,b}, n=3, operator='eq')",
+      "family_id": "F03",
+      "instance_id": "F03_a9b2bec8351b9642",
+      "papel": "conceitual",
+      "values": {
+        "n": 3,
+        "operator": "eq"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F03(Σ={a,b}, n=2, operator='ge')",
+      "family_id": "F03",
+      "instance_id": "F03_eb869b7c43290b9d",
+      "papel": "conceitual",
+      "values": {
+        "n": 2,
+        "operator": "ge"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F10(Σ={a,b}, direction='start', i=3, symbol='b')",
+      "family_id": "F10",
+      "instance_id": "F10_0e099d860a1636b5",
+      "papel": "conceitual",
+      "values": {
+        "direction": "start",
+        "i": 3,
+        "symbol": "b"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F10(Σ={a,b}, direction='end', i=3, symbol='a')",
+      "family_id": "F10",
+      "instance_id": "F10_2e6d3fc43c32edfb",
+      "papel": "conceitual",
+      "values": {
+        "direction": "end",
+        "i": 3,
+        "symbol": "a"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F10(Σ={a,b}, direction='start', i=2, symbol='a')",
+      "family_id": "F10",
+      "instance_id": "F10_578f6783ed23e835",
+      "papel": "conceitual",
+      "values": {
+        "direction": "start",
+        "i": 2,
+        "symbol": "a"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F10(Σ={a,b}, direction='start', i=2, symbol='b')",
+      "family_id": "F10",
+      "instance_id": "F10_7a1c6c2a86d45492",
+      "papel": "conceitual",
+      "values": {
+        "direction": "start",
+        "i": 2,
+        "symbol": "b"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F10(Σ={a,b}, direction='end', i=2, symbol='b')",
+      "family_id": "F10",
+      "instance_id": "F10_972c871b2c494c25",
+      "papel": "conceitual",
+      "values": {
+        "direction": "end",
+        "i": 2,
+        "symbol": "b"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F10(Σ={a,b}, direction='start', i=3, symbol='a')",
+      "family_id": "F10",
+      "instance_id": "F10_a057da1bfc6cb26e",
+      "papel": "conceitual",
+      "values": {
+        "direction": "start",
+        "i": 3,
+        "symbol": "a"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F11(Σ={a,b}, u='bab')",
+      "family_id": "F11",
+      "instance_id": "F11_02de58c631102c17",
+      "papel": "conceitual",
+      "values": {
+        "u": "bab"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F11(Σ={a,b}, u='abb')",
+      "family_id": "F11",
+      "instance_id": "F11_3549989758aa0b39",
+      "papel": "conceitual",
+      "values": {
+        "u": "abb"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F11(Σ={a,b}, u='aba')",
+      "family_id": "F11",
+      "instance_id": "F11_5d01d24304abbb25",
+      "papel": "conceitual",
+      "values": {
+        "u": "aba"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F11(Σ={a,b}, u='aab')",
+      "family_id": "F11",
+      "instance_id": "F11_6579baee1c7dc704",
+      "papel": "conceitual",
+      "values": {
+        "u": "aab"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F11(Σ={a,b}, u='bba')",
+      "family_id": "F11",
+      "instance_id": "F11_920c763c71153b6f",
+      "papel": "conceitual",
+      "values": {
+        "u": "bba"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F11(Σ={a,b}, u='baa')",
+      "family_id": "F11",
+      "instance_id": "F11_ed02e332f4761843",
+      "papel": "conceitual",
+      "values": {
+        "u": "baa"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F12(Σ={a,b}, left='F02', operator='and', right='F01')",
+      "family_id": "F12",
+      "instance_id": "F12_015328a7b12eeb78",
+      "papel": "conceitual",
+      "values": {
+        "left": "F02",
+        "operator": "and",
+        "right": "F01"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F12(Σ={a,b}, left='F04', operator='not', right='F01')",
+      "family_id": "F12",
+      "instance_id": "F12_123f8cf1fda75abb",
+      "papel": "conceitual",
+      "values": {
+        "left": "F04",
+        "operator": "not",
+        "right": "F01"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F12(Σ={a,b}, left='F02', operator='not', right='F04')",
+      "family_id": "F12",
+      "instance_id": "F12_148df78db0fb5534",
+      "papel": "conceitual",
+      "values": {
+        "left": "F02",
+        "operator": "not",
+        "right": "F04"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F12(Σ={a,b}, left='F05', operator='or', right='F02')",
+      "family_id": "F12",
+      "instance_id": "F12_2257f93d97ad8318",
+      "papel": "conceitual",
+      "values": {
+        "left": "F05",
+        "operator": "or",
+        "right": "F02"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F12(Σ={a,b}, left='F04', operator='or', right='F02')",
+      "family_id": "F12",
+      "instance_id": "F12_24f8d3e81274af5d",
+      "papel": "conceitual",
+      "values": {
+        "left": "F04",
+        "operator": "or",
+        "right": "F02"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F12(Σ={a,b}, left='F04', operator='and', right='F01')",
+      "family_id": "F12",
+      "instance_id": "F12_30fbc12f47782004",
+      "papel": "conceitual",
+      "values": {
+        "left": "F04",
+        "operator": "and",
+        "right": "F01"
+      }
+    }
+  ],
+  "eq_parent": [
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F01(Σ={a,b}, variant='epsilon')",
+      "family_id": "F01",
+      "instance_id": "F01_97353cf112418d38",
+      "papel": "eq_parent",
+      "values": {
+        "variant": "epsilon"
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F02(Σ={0,1}, k=0, m=3)",
+      "family_id": "F02",
+      "instance_id": "F02_88fe869f25ca8f55",
+      "papel": "eq_parent",
+      "values": {
+        "k": 0,
+        "m": 3
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F04(Σ={p,q,r}, k=2, m=3, symbol='r')",
+      "family_id": "F04",
+      "instance_id": "F04_517dfeb9bd2a5257",
+      "papel": "eq_parent",
+      "values": {
+        "k": 2,
+        "m": 3,
+        "symbol": "r"
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F05(Σ={0,1}, n=2, operator='eq', symbol='0')",
+      "family_id": "F05",
+      "instance_id": "F05_1f0ec8ee6106ebe6",
+      "papel": "eq_parent",
+      "values": {
+        "n": 2,
+        "operator": "eq",
+        "symbol": "0"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F06(Σ={p,q,r}, u='rr')",
+      "family_id": "F06",
+      "instance_id": "F06_1203d48d1268ac34",
+      "papel": "eq_parent",
+      "values": {
+        "u": "rr"
+      }
+    },
+    {
+      "alphabet": [
+        "x",
+        "y"
+      ],
+      "definicao_semantica": "F07(Σ={x,y}, u='yxx')",
+      "family_id": "F07",
+      "instance_id": "F07_1762dc0ac6d6427b",
+      "papel": "eq_parent",
+      "values": {
+        "u": "yxx"
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F08(Σ={0,1}, u='00')",
+      "family_id": "F08",
+      "instance_id": "F08_2855cda921b537cc",
+      "papel": "eq_parent",
+      "values": {
+        "u": "00"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F09(Σ={a,b,c}, u='baa')",
+      "family_id": "F09",
+      "instance_id": "F09_2718c90ada17d5f3",
+      "papel": "eq_parent",
+      "values": {
+        "u": "baa"
+      }
+    }
+  ],
+  "regular": [
+    {
+      "alphabet": [
+        "x",
+        "y"
+      ],
+      "definicao_semantica": "F01(Σ={x,y}, variant='sigma_plus')",
+      "family_id": "F01",
+      "instance_id": "F01_09de236f57f057f3",
+      "papel": "regular",
+      "values": {
+        "variant": "sigma_plus"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F01(Σ={a,b}, variant='empty')",
+      "family_id": "F01",
+      "instance_id": "F01_1818f7364dab8700",
+      "papel": "regular",
+      "values": {
+        "variant": "empty"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F01(Σ={p,q,r}, variant='sigma_star')",
+      "family_id": "F01",
+      "instance_id": "F01_245390045fd258e8",
+      "papel": "regular",
+      "values": {
+        "variant": "sigma_star"
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F01(Σ={0,1}, variant='sigma_plus')",
+      "family_id": "F01",
+      "instance_id": "F01_25b36d95953cf742",
+      "papel": "regular",
+      "values": {
+        "variant": "sigma_plus"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F01(Σ={a,b,c}, variant='sigma_plus')",
+      "family_id": "F01",
+      "instance_id": "F01_2e4187bc3cff4e74",
+      "papel": "regular",
+      "values": {
+        "variant": "sigma_plus"
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F01(Σ={0,1}, variant='sigma_star')",
+      "family_id": "F01",
+      "instance_id": "F01_32e336e46ce1f7fb",
+      "papel": "regular",
+      "values": {
+        "variant": "sigma_star"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F01(Σ={a,b}, variant='sigma_plus')",
+      "family_id": "F01",
+      "instance_id": "F01_43d0c1c60e830db4",
+      "papel": "regular",
+      "values": {
+        "variant": "sigma_plus"
+      }
+    },
+    {
+      "alphabet": [
+        "x",
+        "y"
+      ],
+      "definicao_semantica": "F01(Σ={x,y}, variant='epsilon')",
+      "family_id": "F01",
+      "instance_id": "F01_4c455a0aaf78dc31",
+      "papel": "regular",
+      "values": {
+        "variant": "epsilon"
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F01(Σ={0,1}, variant='epsilon')",
+      "family_id": "F01",
+      "instance_id": "F01_6f5a235a3decc31f",
+      "papel": "regular",
+      "values": {
+        "variant": "epsilon"
+      }
+    },
+    {
+      "alphabet": [
+        "x",
+        "y"
+      ],
+      "definicao_semantica": "F01(Σ={x,y}, variant='empty')",
+      "family_id": "F01",
+      "instance_id": "F01_79e5626c07ffdd0f",
+      "papel": "regular",
+      "values": {
+        "variant": "empty"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F01(Σ={a,b}, variant='sigma_star')",
+      "family_id": "F01",
+      "instance_id": "F01_84f8fb5c712e1650",
+      "papel": "regular",
+      "values": {
+        "variant": "sigma_star"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F01(Σ={a,b,c}, variant='sigma_star')",
+      "family_id": "F01",
+      "instance_id": "F01_9061e7cc6bbcceb8",
+      "papel": "regular",
+      "values": {
+        "variant": "sigma_star"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F02(Σ={p,q,r}, k=1, m=3)",
+      "family_id": "F02",
+      "instance_id": "F02_1c36749ca249dc0b",
+      "papel": "regular",
+      "values": {
+        "k": 1,
+        "m": 3
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F02(Σ={a,b}, k=1, m=3)",
+      "family_id": "F02",
+      "instance_id": "F02_1cbec58fea25755c",
+      "papel": "regular",
+      "values": {
+        "k": 1,
+        "m": 3
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F02(Σ={a,b,c}, k=0, m=2)",
+      "family_id": "F02",
+      "instance_id": "F02_262048c9405495da",
+      "papel": "regular",
+      "values": {
+        "k": 0,
+        "m": 2
+      }
+    },
+    {
+      "alphabet": [
+        "x",
+        "y"
+      ],
+      "definicao_semantica": "F02(Σ={x,y}, k=1, m=2)",
+      "family_id": "F02",
+      "instance_id": "F02_3b6c6e2953e602b5",
+      "papel": "regular",
+      "values": {
+        "k": 1,
+        "m": 2
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F02(Σ={p,q,r}, k=1, m=2)",
+      "family_id": "F02",
+      "instance_id": "F02_40945aabd53dea69",
+      "papel": "regular",
+      "values": {
+        "k": 1,
+        "m": 2
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F02(Σ={0,1}, k=1, m=3)",
+      "family_id": "F02",
+      "instance_id": "F02_43fb18e293a28589",
+      "papel": "regular",
+      "values": {
+        "k": 1,
+        "m": 3
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F02(Σ={a,b}, k=1, m=2)",
+      "family_id": "F02",
+      "instance_id": "F02_45fe4c7ced5545df",
+      "papel": "regular",
+      "values": {
+        "k": 1,
+        "m": 2
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F02(Σ={0,1}, k=0, m=2)",
+      "family_id": "F02",
+      "instance_id": "F02_54c755803e4b7a20",
+      "papel": "regular",
+      "values": {
+        "k": 0,
+        "m": 2
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F02(Σ={a,b}, k=2, m=3)",
+      "family_id": "F02",
+      "instance_id": "F02_62ba8472be7fea52",
+      "papel": "regular",
+      "values": {
+        "k": 2,
+        "m": 3
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F02(Σ={p,q,r}, k=0, m=3)",
+      "family_id": "F02",
+      "instance_id": "F02_6462891416207a1b",
+      "papel": "regular",
+      "values": {
+        "k": 0,
+        "m": 3
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F02(Σ={a,b}, k=0, m=2)",
+      "family_id": "F02",
+      "instance_id": "F02_6c70f2ddc42aada2",
+      "papel": "regular",
+      "values": {
+        "k": 0,
+        "m": 2
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F02(Σ={p,q,r}, k=2, m=3)",
+      "family_id": "F02",
+      "instance_id": "F02_772a38662bf0b6a1",
+      "papel": "regular",
+      "values": {
+        "k": 2,
+        "m": 3
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F04(Σ={a,b,c}, k=2, m=3, symbol='b')",
+      "family_id": "F04",
+      "instance_id": "F04_043a7d459f418b0a",
+      "papel": "regular",
+      "values": {
+        "k": 2,
+        "m": 3,
+        "symbol": "b"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F04(Σ={a,b}, k=1, m=3, symbol='b')",
+      "family_id": "F04",
+      "instance_id": "F04_08a984c5b524dd31",
+      "papel": "regular",
+      "values": {
+        "k": 1,
+        "m": 3,
+        "symbol": "b"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F04(Σ={a,b,c}, k=0, m=3, symbol='b')",
+      "family_id": "F04",
+      "instance_id": "F04_0cc80cb2db28ded1",
+      "papel": "regular",
+      "values": {
+        "k": 0,
+        "m": 3,
+        "symbol": "b"
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F04(Σ={0,1}, k=0, m=3, symbol='0')",
+      "family_id": "F04",
+      "instance_id": "F04_135b4eb86a591aab",
+      "papel": "regular",
+      "values": {
+        "k": 0,
+        "m": 3,
+        "symbol": "0"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F04(Σ={a,b,c}, k=0, m=2, symbol='c')",
+      "family_id": "F04",
+      "instance_id": "F04_247783e36779914d",
+      "papel": "regular",
+      "values": {
+        "k": 0,
+        "m": 2,
+        "symbol": "c"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F04(Σ={a,b}, k=0, m=3, symbol='b')",
+      "family_id": "F04",
+      "instance_id": "F04_2d8bb05837e2e7bf",
+      "papel": "regular",
+      "values": {
+        "k": 0,
+        "m": 3,
+        "symbol": "b"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F04(Σ={p,q,r}, k=0, m=2, symbol='r')",
+      "family_id": "F04",
+      "instance_id": "F04_35e21057428ec18a",
+      "papel": "regular",
+      "values": {
+        "k": 0,
+        "m": 2,
+        "symbol": "r"
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F04(Σ={0,1}, k=1, m=2, symbol='0')",
+      "family_id": "F04",
+      "instance_id": "F04_3c4ef8264e53a2ca",
+      "papel": "regular",
+      "values": {
+        "k": 1,
+        "m": 2,
+        "symbol": "0"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F04(Σ={a,b}, k=1, m=2, symbol='b')",
+      "family_id": "F04",
+      "instance_id": "F04_3e7206f7c351d520",
+      "papel": "regular",
+      "values": {
+        "k": 1,
+        "m": 2,
+        "symbol": "b"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F04(Σ={a,b}, k=2, m=3, symbol='a')",
+      "family_id": "F04",
+      "instance_id": "F04_3f63f3b0bacde367",
+      "papel": "regular",
+      "values": {
+        "k": 2,
+        "m": 3,
+        "symbol": "a"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F04(Σ={a,b,c}, k=2, m=3, symbol='c')",
+      "family_id": "F04",
+      "instance_id": "F04_41b58eb7a4515587",
+      "papel": "regular",
+      "values": {
+        "k": 2,
+        "m": 3,
+        "symbol": "c"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F04(Σ={a,b}, k=2, m=3, symbol='b')",
+      "family_id": "F04",
+      "instance_id": "F04_4b52c4cbd1a1b8a7",
+      "papel": "regular",
+      "values": {
+        "k": 2,
+        "m": 3,
+        "symbol": "b"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F05(Σ={p,q,r}, n=3, operator='ge', symbol='q')",
+      "family_id": "F05",
+      "instance_id": "F05_00e11188c73d28e7",
+      "papel": "regular",
+      "values": {
+        "n": 3,
+        "operator": "ge",
+        "symbol": "q"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F05(Σ={p,q,r}, n=1, operator='eq', symbol='r')",
+      "family_id": "F05",
+      "instance_id": "F05_01733cc5a1215295",
+      "papel": "regular",
+      "values": {
+        "n": 1,
+        "operator": "eq",
+        "symbol": "r"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F05(Σ={a,b}, n=1, operator='le', symbol='b')",
+      "family_id": "F05",
+      "instance_id": "F05_0460eeec0ee4c851",
+      "papel": "regular",
+      "values": {
+        "n": 1,
+        "operator": "le",
+        "symbol": "b"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F05(Σ={a,b}, n=1, operator='ge', symbol='b')",
+      "family_id": "F05",
+      "instance_id": "F05_0487eaa00f95db14",
+      "papel": "regular",
+      "values": {
+        "n": 1,
+        "operator": "ge",
+        "symbol": "b"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F05(Σ={p,q,r}, n=3, operator='ge', symbol='r')",
+      "family_id": "F05",
+      "instance_id": "F05_06607d3e75e549fa",
+      "papel": "regular",
+      "values": {
+        "n": 3,
+        "operator": "ge",
+        "symbol": "r"
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F05(Σ={0,1}, n=3, operator='le', symbol='0')",
+      "family_id": "F05",
+      "instance_id": "F05_0704a376d9abd8eb",
+      "papel": "regular",
+      "values": {
+        "n": 3,
+        "operator": "le",
+        "symbol": "0"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F05(Σ={a,b,c}, n=2, operator='ge', symbol='a')",
+      "family_id": "F05",
+      "instance_id": "F05_0de6ad9eaa2c8b45",
+      "papel": "regular",
+      "values": {
+        "n": 2,
+        "operator": "ge",
+        "symbol": "a"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F05(Σ={p,q,r}, n=1, operator='ge', symbol='q')",
+      "family_id": "F05",
+      "instance_id": "F05_0f3964feda3cb437",
+      "papel": "regular",
+      "values": {
+        "n": 1,
+        "operator": "ge",
+        "symbol": "q"
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F05(Σ={0,1}, n=3, operator='ge', symbol='0')",
+      "family_id": "F05",
+      "instance_id": "F05_153a86fc18262c12",
+      "papel": "regular",
+      "values": {
+        "n": 3,
+        "operator": "ge",
+        "symbol": "0"
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F05(Σ={0,1}, n=1, operator='le', symbol='0')",
+      "family_id": "F05",
+      "instance_id": "F05_1571c3f5381f893c",
+      "papel": "regular",
+      "values": {
+        "n": 1,
+        "operator": "le",
+        "symbol": "0"
+      }
+    },
+    {
+      "alphabet": [
+        "x",
+        "y"
+      ],
+      "definicao_semantica": "F05(Σ={x,y}, n=1, operator='le', symbol='x')",
+      "family_id": "F05",
+      "instance_id": "F05_1641c534e1355b4f",
+      "papel": "regular",
+      "values": {
+        "n": 1,
+        "operator": "le",
+        "symbol": "x"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F05(Σ={p,q,r}, n=3, operator='le', symbol='q')",
+      "family_id": "F05",
+      "instance_id": "F05_1993c3333c41964c",
+      "papel": "regular",
+      "values": {
+        "n": 3,
+        "operator": "le",
+        "symbol": "q"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F06(Σ={a,b,c}, u='aab')",
+      "family_id": "F06",
+      "instance_id": "F06_0011f59d0b5f8bf3",
+      "papel": "regular",
+      "values": {
+        "u": "aab"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F06(Σ={p,q,r}, u='r')",
+      "family_id": "F06",
+      "instance_id": "F06_00ed025fc9387410",
+      "papel": "regular",
+      "values": {
+        "u": "r"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F06(Σ={a,b,c}, u='ccb')",
+      "family_id": "F06",
+      "instance_id": "F06_00f5b1f2bcff054c",
+      "papel": "regular",
+      "values": {
+        "u": "ccb"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F06(Σ={p,q,r}, u='qpr')",
+      "family_id": "F06",
+      "instance_id": "F06_0206562c642ea04b",
+      "papel": "regular",
+      "values": {
+        "u": "qpr"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F06(Σ={a,b,c}, u='bab')",
+      "family_id": "F06",
+      "instance_id": "F06_042500ba35a3186a",
+      "papel": "regular",
+      "values": {
+        "u": "bab"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F06(Σ={p,q,r}, u='ppr')",
+      "family_id": "F06",
+      "instance_id": "F06_066762f703c44009",
+      "papel": "regular",
+      "values": {
+        "u": "ppr"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F06(Σ={p,q,r}, u='qpp')",
+      "family_id": "F06",
+      "instance_id": "F06_08330b224647c373",
+      "papel": "regular",
+      "values": {
+        "u": "qpp"
+      }
+    },
+    {
+      "alphabet": [
+        "x",
+        "y"
+      ],
+      "definicao_semantica": "F06(Σ={x,y}, u='xyx')",
+      "family_id": "F06",
+      "instance_id": "F06_08eb6866b6962c71",
+      "papel": "regular",
+      "values": {
+        "u": "xyx"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F06(Σ={a,b}, u='ba')",
+      "family_id": "F06",
+      "instance_id": "F06_096a7566f3378b05",
+      "papel": "regular",
+      "values": {
+        "u": "ba"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F06(Σ={a,b,c}, u='bca')",
+      "family_id": "F06",
+      "instance_id": "F06_0d6cc631a3342e73",
+      "papel": "regular",
+      "values": {
+        "u": "bca"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F06(Σ={a,b,c}, u='b')",
+      "family_id": "F06",
+      "instance_id": "F06_0f05ee856549a936",
+      "papel": "regular",
+      "values": {
+        "u": "b"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F06(Σ={a,b,c}, u='bba')",
+      "family_id": "F06",
+      "instance_id": "F06_0ff6080f5110da35",
+      "papel": "regular",
+      "values": {
+        "u": "bba"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F07(Σ={a,b}, u='bbb')",
+      "family_id": "F07",
+      "instance_id": "F07_017aecd36a2faf67",
+      "papel": "regular",
+      "values": {
+        "u": "bbb"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F07(Σ={p,q,r}, u='pqq')",
+      "family_id": "F07",
+      "instance_id": "F07_029e900593bd6ed5",
+      "papel": "regular",
+      "values": {
+        "u": "pqq"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F07(Σ={a,b}, u='ba')",
+      "family_id": "F07",
+      "instance_id": "F07_038dbf746f1bf39c",
+      "papel": "regular",
+      "values": {
+        "u": "ba"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F07(Σ={a,b}, u='ab')",
+      "family_id": "F07",
+      "instance_id": "F07_051f94fc9417aa04",
+      "papel": "regular",
+      "values": {
+        "u": "ab"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F07(Σ={a,b,c}, u='bab')",
+      "family_id": "F07",
+      "instance_id": "F07_057b620e2f273f59",
+      "papel": "regular",
+      "values": {
+        "u": "bab"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F07(Σ={a,b,c}, u='aaa')",
+      "family_id": "F07",
+      "instance_id": "F07_0724bbb49a3fd9fb",
+      "papel": "regular",
+      "values": {
+        "u": "aaa"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F07(Σ={a,b,c}, u='bca')",
+      "family_id": "F07",
+      "instance_id": "F07_07d83e712daced93",
+      "papel": "regular",
+      "values": {
+        "u": "bca"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F07(Σ={a,b,c}, u='abb')",
+      "family_id": "F07",
+      "instance_id": "F07_0b38b37d55040050",
+      "papel": "regular",
+      "values": {
+        "u": "abb"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F07(Σ={a,b,c}, u='ca')",
+      "family_id": "F07",
+      "instance_id": "F07_0e2884dbbf8577cc",
+      "papel": "regular",
+      "values": {
+        "u": "ca"
+      }
+    },
+    {
+      "alphabet": [
+        "0",
+        "1"
+      ],
+      "definicao_semantica": "F07(Σ={0,1}, u='101')",
+      "family_id": "F07",
+      "instance_id": "F07_118aaac62ce3edf0",
+      "papel": "regular",
+      "values": {
+        "u": "101"
+      }
+    },
+    {
+      "alphabet": [
+        "x",
+        "y"
+      ],
+      "definicao_semantica": "F07(Σ={x,y}, u='xyy')",
+      "family_id": "F07",
+      "instance_id": "F07_12d5255e7155afb7",
+      "papel": "regular",
+      "values": {
+        "u": "xyy"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F07(Σ={p,q,r}, u='ppq')",
+      "family_id": "F07",
+      "instance_id": "F07_12ecac0ced0f5e1a",
+      "papel": "regular",
+      "values": {
+        "u": "ppq"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F08(Σ={p,q,r}, u='rrr')",
+      "family_id": "F08",
+      "instance_id": "F08_01cbaef67785af4d",
+      "papel": "regular",
+      "values": {
+        "u": "rrr"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F08(Σ={a,b,c}, u='cbb')",
+      "family_id": "F08",
+      "instance_id": "F08_08bdd3b73fdfb43d",
+      "papel": "regular",
+      "values": {
+        "u": "cbb"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F08(Σ={a,b,c}, u='aca')",
+      "family_id": "F08",
+      "instance_id": "F08_0e493ca6707fc03c",
+      "papel": "regular",
+      "values": {
+        "u": "aca"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F08(Σ={a,b,c}, u='cab')",
+      "family_id": "F08",
+      "instance_id": "F08_0ea27ef57fe4079f",
+      "papel": "regular",
+      "values": {
+        "u": "cab"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F08(Σ={p,q,r}, u='ppp')",
+      "family_id": "F08",
+      "instance_id": "F08_11bfa823c1734c8d",
+      "papel": "regular",
+      "values": {
+        "u": "ppp"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F08(Σ={a,b}, u='aaa')",
+      "family_id": "F08",
+      "instance_id": "F08_11dec65a56027534",
+      "papel": "regular",
+      "values": {
+        "u": "aaa"
+      }
+    },
+    {
+      "alphabet": [
+        "x",
+        "y"
+      ],
+      "definicao_semantica": "F08(Σ={x,y}, u='xy')",
+      "family_id": "F08",
+      "instance_id": "F08_19320066e2b5ed69",
+      "papel": "regular",
+      "values": {
+        "u": "xy"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F08(Σ={p,q,r}, u='qq')",
+      "family_id": "F08",
+      "instance_id": "F08_1a1efd6acd83a0cc",
+      "papel": "regular",
+      "values": {
+        "u": "qq"
+      }
+    },
+    {
+      "alphabet": [
+        "x",
+        "y"
+      ],
+      "definicao_semantica": "F08(Σ={x,y}, u='xyx')",
+      "family_id": "F08",
+      "instance_id": "F08_1b9f933d43acd41b",
+      "papel": "regular",
+      "values": {
+        "u": "xyx"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F08(Σ={p,q,r}, u='ppq')",
+      "family_id": "F08",
+      "instance_id": "F08_1c8cbbb4dc79a854",
+      "papel": "regular",
+      "values": {
+        "u": "ppq"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F08(Σ={p,q,r}, u='rqp')",
+      "family_id": "F08",
+      "instance_id": "F08_1cbc33a935e78e99",
+      "papel": "regular",
+      "values": {
+        "u": "rqp"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F08(Σ={p,q,r}, u='prr')",
+      "family_id": "F08",
+      "instance_id": "F08_24d5c75e9b1f2e64",
+      "papel": "regular",
+      "values": {
+        "u": "prr"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F09(Σ={a,b,c}, u='ca')",
+      "family_id": "F09",
+      "instance_id": "F09_001e38f666f740ed",
+      "papel": "regular",
+      "values": {
+        "u": "ca"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F09(Σ={p,q,r}, u='qq')",
+      "family_id": "F09",
+      "instance_id": "F09_031b6ccd56b3bc54",
+      "papel": "regular",
+      "values": {
+        "u": "qq"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F09(Σ={a,b,c}, u='bbb')",
+      "family_id": "F09",
+      "instance_id": "F09_0827091532bdecaf",
+      "papel": "regular",
+      "values": {
+        "u": "bbb"
+      }
+    },
+    {
+      "alphabet": [
+        "x",
+        "y"
+      ],
+      "definicao_semantica": "F09(Σ={x,y}, u='xy')",
+      "family_id": "F09",
+      "instance_id": "F09_138b3adeca448643",
+      "papel": "regular",
+      "values": {
+        "u": "xy"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F09(Σ={p,q,r}, u='qp')",
+      "family_id": "F09",
+      "instance_id": "F09_16f65bafcff74f88",
+      "papel": "regular",
+      "values": {
+        "u": "qp"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F09(Σ={a,b,c}, u='bcb')",
+      "family_id": "F09",
+      "instance_id": "F09_17fe66d3876274d4",
+      "papel": "regular",
+      "values": {
+        "u": "bcb"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F09(Σ={p,q,r}, u='rr')",
+      "family_id": "F09",
+      "instance_id": "F09_1816b7fb50441752",
+      "papel": "regular",
+      "values": {
+        "u": "rr"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b",
+        "c"
+      ],
+      "definicao_semantica": "F09(Σ={a,b,c}, u='cca')",
+      "family_id": "F09",
+      "instance_id": "F09_19c985f10594317f",
+      "papel": "regular",
+      "values": {
+        "u": "cca"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F09(Σ={p,q,r}, u='qpq')",
+      "family_id": "F09",
+      "instance_id": "F09_1be63b9eed77cb55",
+      "papel": "regular",
+      "values": {
+        "u": "qpq"
+      }
+    },
+    {
+      "alphabet": [
+        "a",
+        "b"
+      ],
+      "definicao_semantica": "F09(Σ={a,b}, u='abb')",
+      "family_id": "F09",
+      "instance_id": "F09_1bfe3a828e5c6beb",
+      "papel": "regular",
+      "values": {
+        "u": "abb"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F09(Σ={p,q,r}, u='pr')",
+      "family_id": "F09",
+      "instance_id": "F09_1d5369d39f95414b",
+      "papel": "regular",
+      "values": {
+        "u": "pr"
+      }
+    },
+    {
+      "alphabet": [
+        "p",
+        "q",
+        "r"
+      ],
+      "definicao_semantica": "F09(Σ={p,q,r}, u='prp')",
+      "family_id": "F09",
+      "instance_id": "F09_1de57fd86e07a632",
+      "papel": "regular",
+      "values": {
+        "u": "prp"
+      }
+    }
+  ]
+}

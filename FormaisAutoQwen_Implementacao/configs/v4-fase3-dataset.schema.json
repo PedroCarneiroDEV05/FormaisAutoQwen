@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/formaisautoqwen/v4-fase3-dataset.schema.json",
+  "title": "Registro do dataset V4 Fase 3",
+  "type": "object",
+  "required": [
+    "task_id",
+    "task_category",
+    "split",
+    "family_id",
+    "instance_id",
+    "parent_instance_id",
+    "realization_id",
+    "variant_id",
+    "transformation_id",
+    "task_code",
+    "source_ids",
+    "prompt",
+    "reference_answer",
+    "rubric",
+    "metadata",
+    "provenance"
+  ],
+  "properties": {
+    "task_id": {"type": "string", "minLength": 1},
+    "task_category": {
+      "enum": [
+        "regular_com_afd",
+        "EQ",
+        "conceitual_sem_afd",
+        "fundamento",
+        "composta",
+        "portador_erro"
+      ]
+    },
+    "split": {"enum": ["train", "validation", "test_structural", "test_conceptual"]},
+    "family_id": {"type": "string", "minLength": 1},
+    "instance_id": {"type": ["string", "null"]},
+    "parent_instance_id": {"type": ["string", "null"]},
+    "realization_id": {"type": ["string", "null"]},
+    "variant_id": {"type": ["string", "null"]},
+    "transformation_id": {"type": ["string", "null"]},
+    "task_code": {"type": "string", "minLength": 1},
+    "source_ids": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1},
+    "prompt": {"type": "string", "minLength": 1},
+    "reference_answer": {"type": "string", "minLength": 1},
+    "rubric": {"type": "string", "minLength": 1},
+    "metadata": {"type": "object"},
+    "provenance": {"type": "object"}
+  },
+  "additionalProperties": false
+}

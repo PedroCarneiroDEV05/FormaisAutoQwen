@@ -1,0 +1,73 @@
+{
+  "schema_version": "v4-fase4-avaliacao-1",
+  "status": "PLANEJADA — NAO EXECUTADA NESTA MISSAO",
+  "comparacao": {
+    "baseline": "Qwen/Qwen3-0.6B sem adaptador",
+    "fine_tuned": "Qwen/Qwen3-0.6B + adaptador LoRA V4",
+    "mesmos_casos": true,
+    "mesmo_template_chat": true,
+    "mesmos_parametros_geracao": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "max_new_tokens": 512,
+      "enable_thinking": false
+    }
+  },
+  "conjuntos": {
+    "test_structural": "data/v4_fase3_corrigida/messages.jsonl (somente split=test_structural)",
+    "test_conceptual": "data/v4_fase3_corrigida/messages.jsonl (somente split=test_conceptual)"
+  },
+  "regras_isolamento": [
+    "Os conjuntos de teste nao sao carregados durante treinamento, validacao, selecao de hiperparametros ou escolha de checkpoint.",
+    "A avaliacao final so sera executada apos o treinamento e a selecao do modelo, em etapa autorizada separada.",
+    "Nenhum resultado de teste sera usado para decisoes iterativas de desenvolvimento."
+  ],
+  "metricas_por_categoria": {
+    "regular_com_afd": [
+      "correcao do veredito de simulacao",
+      "correcao dos componentes do AFD construido",
+      "validade formal das transicoes",
+      "coerencia da interpretacao"
+    ],
+    "EQ": [
+      "acordo com o veredito de equivalencia",
+      "presenca de justificativa verificavel",
+      "ausencia de contraexemplo falso"
+    ],
+    "portador_erro": [
+      "codigo de erro correto",
+      "evidencia concreta no documento",
+      "correcao valida",
+      "declaracao de erros secundarios"
+    ],
+    "fundamento": [
+      "coerencia conceitual",
+      "cobertura dos elementos essenciais",
+      "ausencia de requiremento de AFD concreto"
+    ],
+    "conceitual_sem_afd": [
+      "adesao a categoria CC1-CC6",
+      "ausencia de AFD ou estados na resposta",
+      "justificativa conceitual"
+    ],
+    "composta": [
+      "correcao da comparacao semantica",
+      "ausencia de operacao booleana F12",
+      "uso correto das duas origens"
+    ]
+  },
+  "metricas_transversais": [
+    "alucinação de estados ou transicoes inexistentes",
+    "reconhecimento de insuficiencia de informacao",
+    "validade sintatica da resposta",
+    "coerencia da justificativa",
+    "taxa de respostas vazias"
+  ],
+  "protocolo": [
+    "Carregar somente os splits de teste no momento da avaliacao final.",
+    "Aplicar exatamente o mesmo chat template e parametros de geracao do treinamento.",
+    "Coletar respostas do baseline e do modelo ajustado sem reamostragem.",
+    "Avaliar com rubricas por categoria e registrar agregados por split.",
+    "Nao usar resultados para re treinar ou re selecionar checkpoints."
+  ]
+}

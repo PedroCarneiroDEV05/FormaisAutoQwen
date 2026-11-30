@@ -1,0 +1,69 @@
+{
+  "aprovado": true,
+  "checagens": {
+    "assistant_nao_vazio": true,
+    "contagens_split": true,
+    "dataset_existe": true,
+    "fonte_tem_splits_de_teste": true,
+    "hash_dataset_oficial": true,
+    "limite_caracteres_razoavel": true,
+    "loader_rejeita_teste": true,
+    "manifesto_coerente": true,
+    "manifesto_hash_messages": true,
+    "mensagens_validas": true,
+    "ordem_deterministica": true,
+    "papeis_corretos": true,
+    "resposta_fora_do_user": true,
+    "sem_splits_de_teste": true,
+    "source_ids_unicos": true
+  },
+  "config": {
+    "enable_thinking": false,
+    "lora_alpha": 32,
+    "lora_r": 16,
+    "max_length": 2048,
+    "modelo": "Qwen/Qwen3-0.6B",
+    "train_on_roles": [
+      "assistant"
+    ]
+  },
+  "contagens": {
+    "train": 384,
+    "validation": 184
+  },
+  "contagens_fonte": {
+    "test_conceptual": 180,
+    "test_structural": 288,
+    "train": 384,
+    "validation": 184
+  },
+  "erros": [],
+  "estatisticas": {
+    "caracteres_prompt": {
+      "max": 1784,
+      "media": 1095.8,
+      "min": 345
+    },
+    "caracteres_resposta": {
+      "max": 1014,
+      "media": 153.0,
+      "min": 35
+    },
+    "por_categoria": {
+      "fundamento": 64,
+      "portador_erro": 120,
+      "regular_com_afd": 384
+    },
+    "por_split": {
+      "train": 384,
+      "validation": 184
+    },
+    "total": 568
+  },
+  "hash_messages": "24a6e70c1785c27705071fc8c6c35121721b73a4be66f5091e9e57c7089de7db",
+  "limitacoes": [
+    "Nao ha tokenizer carregado: comprimento real em tokens nao foi medido.",
+    "Nao ha bibliotecas transformers/peft/trl instaladas: compatibilidade com Qwen3-0.6B nao foi testada.",
+    "Nao foi executado treinamento, inferencia ou avaliacao de modelo."
+  ]
+}

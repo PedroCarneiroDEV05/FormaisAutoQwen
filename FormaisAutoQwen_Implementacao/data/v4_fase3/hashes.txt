@@ -1,0 +1,7 @@
+{
+  "catalogo_instancias.json": "fcfafcec2c117773dd377210fc66a220dc7b807809bd8649e145a4fc14941a49",
+  "catalogo_realizacoes.json": "e9aea7e5a058fe607775fc300b367c7cb8e1ed9077c3a39db882f1e0e80cff62",
+  "dataset.jsonl": "139d40d8fa8ad8ec0e295d4520d7d4af2e9e099810d9fafe76aab072b28c0bc9",
+  "relatorio_quantitativos.json": "7a78e4f68efa5fca4635b51b64df3f55da2605c50972e831a56e973f3b66a825",
+  "relatorio_validacao.json": "590d0122cc0b547c1505240a6d87569fd70b57767cf638271ebb53794e18dd84"
+}

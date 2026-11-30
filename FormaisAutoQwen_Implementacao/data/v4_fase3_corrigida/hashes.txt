@@ -1,0 +1,9 @@
+{
+  "catalogo_instancias.json": "fcfafcec2c117773dd377210fc66a220dc7b807809bd8649e145a4fc14941a49",
+  "catalogo_realizacoes.json": "e9aea7e5a058fe607775fc300b367c7cb8e1ed9077c3a39db882f1e0e80cff62",
+  "dataset.jsonl": "948411ea07ecd50126bbc0cde07411613d26454c8c542fc32945bc9c71731449",
+  "messages.jsonl": "24a6e70c1785c27705071fc8c6c35121721b73a4be66f5091e9e57c7089de7db",
+  "relatorio_conversao.json": "430bea8ece742b82439444f8e0c5528c0085b8109cf7c1546a16280d9bfe3be2",
+  "relatorio_quantitativos.json": "7a78e4f68efa5fca4635b51b64df3f55da2605c50972e831a56e973f3b66a825",
+  "relatorio_validacao.json": "94785b6b00dc68d0914d248079dbc4955c86607b4a77f001e3c0f93f8f59cb4b"
+}

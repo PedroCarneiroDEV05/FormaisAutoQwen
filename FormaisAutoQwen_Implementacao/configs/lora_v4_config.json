@@ -1,0 +1,19 @@
+{
+  "schema_version": "v4-fase4-lora-1",
+  "method": "LoRA",
+  "r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "bias": "none",
+  "task_type": "CAUSAL_LM",
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "justificativa": "r=16 com alpha=32 reproduz a configuracao V3 já auditada em T4 16 GB. O modelo de 0.6B cabe em fp16 sem QLoRA; quantizacao adicionaria risco de compatibilidade sem ganho necessario."
+}

@@ -1,0 +1,7 @@
+{
+  "adapter": "src/geradores_v4/fase3/adapter.py",
+  "convertidos": 1036,
+  "formato": "messages",
+  "registros_originais": 1036,
+  "schema": "configs/v4-fase3-messages.schema.json"
+}
