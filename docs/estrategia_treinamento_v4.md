@@ -31,7 +31,7 @@ Este documento descreve a preparação estática do fine-tuning futuro. **Nenhum
 
 ### 1.4 Ainda inexistente
 
-- Configuração V4 versionada (criada nesta missão).
+- Configuração V4 versionada (adicionada nesta etapa).
 - Pipeline que carrega somente train/validation e rejeita splits de teste (criado).
 - Plano de mascaramento de labels (criado).
 - Notebook V4 com guarda de execução (criado).
@@ -50,7 +50,7 @@ Compatibilidade **documentada/planejada**, não comprovada neste ambiente:
 - Tokens especiais: template Qwen3 usa tokens de chat; o token de fim de turno deve ser usado como EOS da resposta. Não afirmar o token literal sem inspecionar o tokenizer.
 - Se `pad_token` for ausente, usar `eos_token` como pad e mascarar padding com `-100`.
 - Treinar somente sobre tokens assistant: sistem e user mascarados; EOS do assistant incluído no target.
-- LoRA é compatível em princípio com os módulos de atenção e MLP do Qwen3; a lista exata deve ser confirmada com `get_peft_model` em etapa autorizada.
+- LoRA é compatível em princípio com os módulos de atenção e MLP do Qwen3; a lista exata deve ser confirmada com `get_peft_model` em ambiente Colab.
 - QLoRA é viável em T4, mas **não recomendado** para 0.6B: o modelo em fp16 cabe e quantização adicionaria risco sem benefício necessário.
 
 Riscos de versão: `transformers`, `peft`, `trl`, `datasets` e `accelerate` evoluem rapidamente; `SFTConfig`, `SFTTrainer` e `assistant_only_loss` podem mudar de assinatura. O notebook usa detecção de assinatura e guardas para reduzir esse risco; a validação real depende das versões instaladas no Colab.
@@ -108,12 +108,12 @@ Os splits de teste não são usados para hiperparâmetros, early stopping, escol
 ## 6. Colab / T4 / Google Drive
 
 - GPU: Tesla T4 16 GB.
-- Instalação futura: `requirements_colab.txt`, somente em etapa autorizada.
+- Instalação futura: `requirements_colab.txt`, executada no Google Colab.
 - Drive: `/content/drive/MyDrive/FormaisAutoQwen_V4/resultados/`.
 - Checkpoints: `resultados/checkpoints/`; adapter final: `resultados/adaptador_final/`; logs: `resultados/logs/`.
 - Retomada: `RESUME_FROM_CHECKPOINT="auto"` procura o maior `checkpoint-*`.
 - Dados de train/validation lidos do repositório clonado; resultados gravados no Drive para evitar perda em quedas de sessão.
-- Nenhuma conta foi conectada e nenhum upload/download foi realizado nesta missão.
+- Nenhuma conta foi conectada e nenhum upload/download foi realizado localmente.
 
 ## 7. Avaliação planejada
 

@@ -2,7 +2,7 @@
 
 Este documento acompanha o notebook `notebooks/FormaisAutoQwen_V4_Treinamento.ipynb`, atualizado com uma etapa isolada `FASE 4.1 — PREFLIGHT EMPÍRICO`.
 
-**Nesta missão local nada foi executado:** não houve download de tokenizer ou modelo, treinamento, inferência, avaliação ou instalação de dependências.
+**Neste ambiente local nada foi executado:** não houve download de tokenizer ou modelo, treinamento, inferência, avaliação ou instalação de dependências.
 
 ## 1. O que a Fase 4.1 valida no Colab
 
@@ -28,7 +28,7 @@ Verificações preparadas:
 - Não há treinamento nem benchmark de treinamento.
 - Não há inferência nem geração de respostas.
 - Não há avaliação de modelo nem uso dos splits de teste.
-- Não há instalação de dependências nesta missão local; no Colab, a instalação depende de etapa autorizada.
+- Não há instalação de dependências neste ambiente local; no Colab, a instalação ocorre na célula de dependências.
 - Não há conexão com contas, uploads ou downloads locais.
 
 ## 3. Células que podem ser executadas no Colab

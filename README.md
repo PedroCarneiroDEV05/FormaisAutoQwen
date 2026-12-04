@@ -180,3 +180,17 @@ python -m unittest discover -s tests -v
 - O modelo base `Qwen/Qwen3-0.6B` possui capacidade reduzida para raciocínio conceitual aberto e generalização semântica estrita, refletida especialmente no *Exact Match* de `test_conceptual` (8,89%).
 - A avaliação automática por *Exact Match* penaliza respostas semanticamente válidas cuja redação difere da referência esperada.
 - Os pesos e checkpoints completos da V4 não acompanham o repositório GitHub (ficam no Google Drive), exigindo acesso externo ou novo treinamento no Colab para uso do adaptador LoRA V4.
+
+---
+
+## 12. Documentação Técnica
+
+- [Arquitetura e Fluxo do Sistema](docs/arquitetura_e_fluxo_sistema.md) — Visão geral, componentes, diagramas e separação simbólico/neural.
+- [Relatório de Treinamento e Avaliação V4](docs/relatorio_treinamento_avaliacao_v4.md) — Configurações executadas, métricas de validação, integridade do adaptador e resultados em teste.
+- [Evolução Histórica V1–V4](docs/evolucao_projeto_v1_v4.md) — Linha do tempo técnica, comparações e lições aprendidas.
+- [Estratégia de Treinamento V4](docs/estrategia_treinamento_v4.md) — Diretrizes de preparação, mascaramento e hiperparâmetros da V4.
+- [Preflight Empírico V4](docs/preflight_empirico_v4.md) — Verificações e pré-condições experimentais antes do treinamento.
+- [Auditoria da Preparação V4](docs/auditoria_preparacao_v4_fase4.md) — Auditoria do pipeline de preparação da Fase 4.
+- [Decisões Técnicas da V4 — Fase 1](docs/decisoes_v4_fase1.md) — Contratos formais e decisões iniciais da V4.
+- [Decisões da Fase 3](docs/decisoes_v4_fase3.md) — Contratos e definições de geração de dados da Fase 3.
+- [Decisões após Correções da Fase 3](docs/decisoes_v4_fase3_corrigida.md) — Ajustes aplicados após auditoria da Fase 3.

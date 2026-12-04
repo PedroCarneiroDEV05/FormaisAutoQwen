@@ -2,7 +2,7 @@
 
 **Veredito: B — APROVADO COM PENDÊNCIAS.**
 
-A preparação estática está concluída e segura. Restam pendências que só podem ser resolvidas em etapa autorizada com dependências de ML instaladas: medição real de tokens, verificação empírica do chat template e das assinaturas de `transformers`/`peft`/`trl`.
+A preparação estática está concluída e segura. Restam pendências que só podem ser resolvidas no ambiente de execução com dependências de ML instaladas: medição real de tokens, verificação empírica do chat template e das assinaturas de `transformers`/`peft`/`trl`.
 
 ## 1. Escopo
 
@@ -34,7 +34,7 @@ Inicial e final idênticos quanto às alterações preexistentes. Foram acrescen
 - `data/v4_fase4_preparado/relatorio_contagens.json`
 - `data/v4_fase4_preparado/hashes.txt`
 
-Nenhum arquivo preexistente foi sobrescrito. Nenhum arquivo existente foi modificado nesta missão.
+Nenhum arquivo preexistente foi sobrescrito. Nenhum arquivo existente foi modificado na preparação.
 
 ## 4. Infraestrutura auditada
 
@@ -44,7 +44,7 @@ Corrigida/substituída: caminhos de dados V3, dataset de texto sem mascaramento,
 
 Obsoleta: qualquer carregamento de `test.jsonl` no pipeline; contagens 191/26 do V3.
 
-Inexistente até esta missão: config V4, pipeline train/validation, plano de masking, notebook V4 com guarda, protocolo de avaliação V4, verificação empírica de compatibilidade.
+Inexistente até esta etapa: config V4, pipeline train/validation, plano de masking, notebook V4 com guarda, protocolo de avaliação V4, verificação empírica de compatibilidade.
 
 ## 5. Configuração e justificativas
 
@@ -84,11 +84,11 @@ Suítes anteriores permaneceram preservadas; nenhum teste antigo foi enfraquecid
 | `data/v4_fase4_preparado/train.jsonl` | `C56F436B252EB7744CF457C39E136D8314A9997C36D6CBC3318E90BC5164DA57` |
 | `data/v4_fase4_preparado/validation.jsonl` | `8770D637F95CC5357EEED16567A69222FEB5157845EB4ED6E97449BB8381EEB8` |
 
-O hash do dataset oficial antes e depois da missão é idêntico.
+O hash do dataset oficial antes e depois da preparação é idêntico.
 
 ## 10. Pendências
 
-1. Instalar dependências em etapa autorizada e registrar versões reais.
+1. Instalar dependências no Google Colab e registrar versões reais.
 2. Carregar o tokenizer Qwen3-0.6B e confirmar chat template, EOS, pad e `enable_thinking=False`.
 3. Medir comprimentos reais em tokens e confirmar `max_length`.
 4. Confirmar assinaturas de `SFTConfig`/`SFTTrainer` e presença de suporte a `assistant_only_loss`.
@@ -96,4 +96,4 @@ O hash do dataset oficial antes e depois da missão é idêntico.
 
 ## 11. Veredito
 
-**B — APROVADO COM PENDÊNCIAS.** A preparação estática, os arquivos, os splits, o masking planejado e os testes foram concluídos com segurança. A execução do treinamento depende das verificações empíricas listadas acima, em etapa futura autorizada.
+**B — APROVADO COM PENDÊNCIAS.** A preparação estática, os arquivos, os splits, o masking planejado e os testes foram concluídos com segurança. A execução do treinamento depende das verificações empíricas listadas acima no ambiente Colab.

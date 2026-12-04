@@ -74,7 +74,7 @@ Splits: train 384, validation 184, test_structural 288, test_conceptual 180. Sub
 
 ## 8. Testes
 
-- Suíte completa: executada após a correção; todas as verificações reportadas como aprovadas na execução da missão.
+- Suíte completa: executada após a correção; todas as verificações reportadas como aprovadas nesta etapa.
 - `tests/test_fase3.py`: 20 testes, OK.
 - `tests/test_fase3_corrigida.py`: 12 testes, OK.
 - Testes das Fases 1/2 e clássicos: 115 testes, OK.
@@ -84,7 +84,7 @@ Splits: train 384, validation 184, test_structural 288, test_conceptual 180. Sub
 
 - Compatibilidade final com tokenizer/modelo-alvo ainda depende de decisão futura; o adapter fornece formato ChatML/message-based.
 - `jsonschema` não foi instalado.
-- Nenhum treinamento ou inferência foi executado nesta missão.
+- Nenhum treinamento ou inferência foi executado localmente.
 
 ## 10. Recomendações finais
 

@@ -120,7 +120,7 @@ A geração exige diretório novo ou vazio. Para conferir reprodutibilidade, exe
 - O validador do contrato implementa o subconjunto necessário do JSON Schema; não houve validação independente com a biblioteca `jsonschema` (também pendente desde a Fase 1).
 - Os AFDs auxiliares de erro existem apenas como documentos-base de mutação e não são contabilizados como realizações.
 - As variantes V1–V4 não possuem gerador próprio; são atributos declarados nas famílias que as suportam.
-- As tarefas conceituais e os fundamentos dependem de rubricas curtas aprovadas nesta missão; não houve calibração com modelo.
+- As tarefas conceituais e os fundamentos dependem de rubricas curtas definidas nesta fase; não houve calibração com modelo.
 - Nenhum treinamento ou inferência foi executado.
 - Não foi acessado qualquer artefato protegido da V3.
 
