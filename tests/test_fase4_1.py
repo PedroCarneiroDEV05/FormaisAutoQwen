@@ -55,8 +55,26 @@ class TestFase41Notebook(unittest.TestCase):
         texto = "\n".join(_codigo(nb))
         self.assertNotIn("v3_corrigida/test.jsonl", texto)
         self.assertNotIn("permitidos=None", texto)
-        self.assertIn("permitidos=('train', 'validation'), strict=False", texto)
-        self.assertNotIn("test_structural'", texto.replace("('test_structural', 'test_conceptual')", ""))
+        # Carregamento estanque exclusivo dos splits fisicamente separados
+        self.assertIn("carregar_jsonl_estanque", texto)
+        self.assertIn("'data' / 'v4_fase4_preparado' / 'train.jsonl'", texto)
+        self.assertIn("'data' / 'v4_fase4_preparado' / 'validation.jsonl'", texto)
+        self.assertIn("treino_exemplos = carregar_jsonl_estanque(CAMINHO_TREINO)", texto)
+        self.assertIn("validacao_exemplos = carregar_jsonl_estanque(CAMINHO_VALIDACAO)", texto)
+        # Nenhuma referencia operacional aos splits de teste no notebook de treinamento
+        sem_tupla = texto.replace("('test_structural', 'test_conceptual')", "")
+        self.assertNotIn("test_structural", sem_tupla)
+        self.assertNotIn("test_conceptual", sem_tupla)
+        # Separacao fisica em disco: apenas train/validation e sem vazamento de splits de teste
+        dir_prep = RAIZ / "data" / "v4_fase4_preparado"
+        self.assertEqual(list(dir_prep.glob("test*.jsonl")), [])
+        for nome, split_esperado in (("train.jsonl", "train"), ("validation.jsonl", "validation")):
+            splits_encontrados = {
+                json.loads(ln).get("split")
+                for ln in (dir_prep / nome).read_text(encoding="utf-8").splitlines()
+                if ln.strip()
+            }
+            self.assertEqual(splits_encontrados, {split_esperado})
 
     def test_verificacoes_empiricas_presentes(self) -> None:
         texto = "\n".join(_codigo(_notebook()))

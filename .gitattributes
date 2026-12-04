@@ -1,0 +1,4 @@
+# Preservar finais de linha LF nos datasets e configurações JSON/JSONL para integridade de SHA-256
+*.jsonl text eol=lf
+*.json text eol=lf
+*.py text eol=lf

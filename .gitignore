@@ -1,0 +1,48 @@
+# Python e caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Ambientes virtuais e credenciais
+.venv/
+venv/
+env/
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+
+# Artefatos locais do Git e arquivos temporários
+FETCH_HEAD
+*.tmp
+*.bak
+*.log
+
+# Sistema operacional e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Pesos, tokenizers binários, checkpoints e resultados pesados de treinamento
+adapters/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+tokenizer.json
+resultados/v4/
+resultados/**/checkpoint-*/
+
+# Backups e pastas locais de arquivo/auditoria
+*.zip
+*.tar.gz
+FormaisAutoQwen_backup_*
+FormaisAutoQwen_Auditoria/
+resultados_v3_para_github/
+FormaisAutoQwen_Arquivo_Local/
