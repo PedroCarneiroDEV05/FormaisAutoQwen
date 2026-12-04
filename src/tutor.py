@@ -8,6 +8,11 @@ from pathlib import Path
 from .afd_engine import AFD, validar_especificacao_afd
 from .afd_models import EspecificacaoAFD, ResultadoSimulacao, ResultadoValidacao
 from .afd_parser import carregar_afd_de_arquivo, parse_afd_de_json, parse_afd_de_texto
+from .base_conhecimento import (
+    consultar_conhecimento,
+    eh_saudacao,
+    validar_explicacao_neural,
+)
 from .qwen_client import QwenConfig, RespostaLLM, StatusModelo, TutorQwenLLM
 
 
@@ -15,7 +20,7 @@ from .qwen_client import QwenConfig, RespostaLLM, StatusModelo, TutorQwenLLM
 class RespostaTutor:
     """Resposta consolidada do tutor para a interface (CLI ou Web)."""
 
-    origem: str  # "simbolico" ou "qwen"
+    origem: str  # "simbolico", "conhecimento_formal", "conhecimento_formal+qwen" ou "qwen"
     texto: str
     llm_disponivel: bool
     erro: str | None = None
@@ -149,8 +154,25 @@ class TutorAFD:
             f"{resumo_contexto}"
         )
 
+    def _historico_para_qwen(self) -> list[dict[str, str]]:
+        """Compacta respostas longas da base formal/simbólica para evitar repetição no Qwen."""
+        prefixos_estruturados = (
+            "[Conhecimento Formal Validado",
+            "[Simulação Simbólica Determinística",
+            "[Aviso — Geração Neural Não Verificada]",
+        )
+        resumo: list[dict[str, str]] = []
+        for item in self.historico_chat[-4:]:
+            role = item.get("role", "")
+            content = item.get("content", "")
+            if role == "assistant" and content.startswith(prefixos_estruturados):
+                primeira_linha = content.splitlines()[0][:160]
+                content = f"{primeira_linha} (resposta formal já entregue)"
+            resumo.append({"role": role, "content": content})
+        return resumo
+
     def perguntar(self, pergunta: str) -> RespostaTutor:
-        """Envia uma pergunta ao tutor (usa Qwen se carregado; caso contrário, fallback simbólico)."""
+        """Envia uma pergunta ao tutor combinando base formal, motor simbólico e Qwen."""
         pergunta_limpa = pergunta.strip()
         if not pergunta_limpa:
             return RespostaTutor(
@@ -159,19 +181,86 @@ class TutorAFD:
                 llm_disponivel=self.qwen.esta_carregado,
             )
 
+        if eh_saudacao(pergunta_limpa):
+            return RespostaTutor(
+                origem="sistema",
+                texto=(
+                    "Olá! Sou o tutor do FormaisAutoQwen V4. Posso ajudar com "
+                    "conceitos de AFD/AFN, validação de autômatos e simulação de "
+                    "palavras passo a passo. Como posso ajudar?"
+                ),
+                llm_disponivel=self.qwen.esta_carregado,
+            )
+
+        consulta = consultar_conhecimento(
+            pergunta_limpa,
+            tem_afd_carregado=(self.afd_atual is not None),
+        )
+        if consulta is not None:
+            if consulta.origem == "simbolico":
+                self.historico_chat.append({"role": "user", "content": pergunta_limpa})
+                self.historico_chat.append({"role": "assistant", "content": consulta.texto_formal})
+                return RespostaTutor(
+                    origem="simbolico",
+                    texto=consulta.texto_formal,
+                    llm_disponivel=self.qwen.esta_carregado,
+                )
+
+            if self.qwen.esta_carregado:
+                resp_didatica: RespostaLLM = self.qwen.responder(
+                    pergunta=(
+                        f"{pergunta_limpa}\n\n"
+                        "Resuma de forma didática em 2 ou 3 frases usando apenas o "
+                        "conhecimento formal verificado no contexto, sem alterar fórmulas."
+                    ),
+                    contexto_afd=consulta.contexto_para_llm,
+                    historico=None,
+                )
+                if resp_didatica.sucesso and validar_explicacao_neural(
+                    resp_didatica.texto, consulta
+                ):
+                    texto_final = (
+                        f"{consulta.texto_formal}\n\n"
+                        f"[Explicação Didática — Qwen3-0.6B]\n{resp_didatica.texto}"
+                    )
+                    self.historico_chat.append({"role": "user", "content": pergunta_limpa})
+                    self.historico_chat.append({"role": "assistant", "content": texto_final})
+                    return RespostaTutor(
+                        origem="conhecimento_formal+qwen",
+                        texto=texto_final,
+                        llm_disponivel=True,
+                    )
+
+            self.historico_chat.append({"role": "user", "content": pergunta_limpa})
+            self.historico_chat.append({"role": "assistant", "content": consulta.texto_formal})
+            return RespostaTutor(
+                origem="conhecimento_formal",
+                texto=consulta.texto_formal,
+                llm_disponivel=self.qwen.esta_carregado,
+            )
+
         if self.qwen.esta_carregado:
             contexto = self.gerar_contexto_simbolico()
             resp: RespostaLLM = self.qwen.responder(
                 pergunta=pergunta_limpa,
                 contexto_afd=contexto,
-                historico=self.historico_chat[-6:],
+                historico=self._historico_para_qwen(),
             )
             if resp.sucesso:
+                texto_resp = resp.texto.strip()
+                prefixo_aviso = "[Aviso — Geração Neural Não Verificada]"
+                if not texto_resp.startswith(prefixo_aviso):
+                    texto_resp = (
+                        f"{prefixo_aviso}\n"
+                        "Esta resposta foi gerada pelo Qwen3-0.6B sem validação formal "
+                        "e pode conter imprecisões.\n\n"
+                        f"{texto_resp}"
+                    )
                 self.historico_chat.append({"role": "user", "content": pergunta_limpa})
-                self.historico_chat.append({"role": "assistant", "content": resp.texto})
+                self.historico_chat.append({"role": "assistant", "content": texto_resp})
                 return RespostaTutor(
                     origem="qwen",
-                    texto=resp.texto,
+                    texto=texto_resp,
                     llm_disponivel=True,
                 )
             return RespostaTutor(

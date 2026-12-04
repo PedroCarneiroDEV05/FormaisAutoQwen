@@ -16,7 +16,7 @@ HTML_PAGINA = """<!DOCTYPE html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FormaisAutoQwen V3 — Tutor de AFDs</title>
+  <title>FormaisAutoQwen V4 — Tutor de AFDs</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -139,7 +139,7 @@ HTML_PAGINA = """<!DOCTYPE html>
 </head>
 <body>
   <header>
-    <h1>FormaisAutoQwen V3 — Tutor de AFDs</h1>
+    <h1>FormaisAutoQwen V4 — Tutor de AFDs</h1>
     <div class="badge" id="statusBadge">Verificando status do modelo...</div>
   </header>
 
@@ -231,9 +231,18 @@ HTML_PAGINA = """<!DOCTYPE html>
       log.innerHTML += `<div class="msg user"></div>`;
       log.lastElementChild.textContent = pergunta;
 
-      const res = await api('/api/chat', { pergunta });
-      log.innerHTML += `<div class="msg tutor"></div>`;
-      log.lastElementChild.textContent = `[${res.origem}] ${res.texto}`;
+      const placeholder = document.createElement('div');
+      placeholder.className = 'msg tutor';
+      placeholder.textContent = 'Gerando resposta...';
+      log.appendChild(placeholder);
+      log.scrollTop = log.scrollHeight;
+
+      try {
+        const res = await api('/api/chat', { pergunta });
+        placeholder.textContent = `[${res.origem}] ${res.texto}`;
+      } catch (err) {
+        placeholder.textContent = `Erro ao consultar tutor: ${err}`;
+      }
       log.scrollTop = log.scrollHeight;
     }
 
