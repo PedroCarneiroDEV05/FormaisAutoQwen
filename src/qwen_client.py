@@ -280,6 +280,8 @@ class TutorQwenLLM:
         kwargs_gen: dict[str, Any] = {
             "max_new_tokens": self.config.max_new_tokens,
             "do_sample": bool(self.config.do_sample and self.config.temperature > 0),
+            "repetition_penalty": 1.15,
+            "no_repeat_ngram_size": 4,
             "pad_token_id": self._tokenizer.pad_token_id or self._tokenizer.eos_token_id,
         }
         if kwargs_gen["do_sample"]:
